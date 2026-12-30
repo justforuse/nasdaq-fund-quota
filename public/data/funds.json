@@ -6,9 +6,9 @@
       "name": "广发纳指100ETF联接美元(QDII)A",
       "limitStatus": "unlimited",
       "limitNote": "无限制",
-      "oneYearReturn": 7.39,
+      "oneYearReturn": 7.24,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.055Z",
+      "lastUpdated": "2026-12-30T23:53:40.405Z",
       "netValue": 1.1286,
       "estimatedChange": null,
       "rate": null
@@ -20,9 +20,9 @@
       "limitStatus": "limited",
       "limitAmount": 5,
       "limitNote": "单日限额 5 元",
-      "oneYearReturn": 1.11,
+      "oneYearReturn": 0.97,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 5.7868,
       "estimatedChange": null,
       "rate": null
@@ -35,7 +35,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 9.46,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.6223,
       "estimatedChange": null,
       "rate": null
@@ -49,7 +49,7 @@
       "limitNote": "单日限额 5 元",
       "oneYearReturn": 1.98,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 7.4249,
       "estimatedChange": null,
       "rate": null
@@ -62,7 +62,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 7.05,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.1082,
       "estimatedChange": null,
       "rate": null
@@ -76,7 +76,7 @@
       "limitNote": "单日限额 5 元",
       "oneYearReturn": 0.68,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 5.7273,
       "estimatedChange": null,
       "rate": null
@@ -89,7 +89,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 8,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.4818,
       "estimatedChange": null,
       "rate": null
@@ -101,9 +101,9 @@
       "limitStatus": "limited",
       "limitAmount": 10,
       "limitNote": "单日限额 10 元",
-      "oneYearReturn": 2.71,
+      "oneYearReturn": 2.59,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 3.1205,
       "estimatedChange": null,
       "rate": null
@@ -116,7 +116,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 7.68,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.4657,
       "estimatedChange": null,
       "rate": null
@@ -129,7 +129,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 3.96,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 4.0919,
       "estimatedChange": null,
       "rate": null
@@ -142,7 +142,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 9.13,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.6107,
       "estimatedChange": null,
       "rate": null
@@ -153,9 +153,9 @@
       "name": "华安纳斯达克100ETF联接(QDII)C",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 2.74,
+      "oneYearReturn": 2.62,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 7.4569,
       "estimatedChange": null,
       "rate": null
@@ -168,7 +168,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 4.55,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.908,
       "estimatedChange": null,
       "rate": null
@@ -181,7 +181,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 4.24,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.8812,
       "estimatedChange": null,
       "rate": null
@@ -194,7 +194,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 9.79,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.2859,
       "estimatedChange": null,
       "rate": null
@@ -205,9 +205,9 @@
       "name": "博时纳斯达克100ETF发起式联接(QDII)A人民币",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 4.62,
+      "oneYearReturn": 4.49,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.985,
       "estimatedChange": null,
       "rate": null
@@ -220,7 +220,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 9.7,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.2963,
       "estimatedChange": null,
       "rate": null
@@ -231,9 +231,9 @@
       "name": "博时纳斯达克100ETF发起式联接(QDII)C人民币",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 4.3,
+      "oneYearReturn": 4.18,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.9572,
       "estimatedChange": null,
       "rate": null
@@ -246,7 +246,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 9.36,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.2921,
       "estimatedChange": null,
       "rate": null
@@ -258,9 +258,9 @@
       "limitStatus": "limited",
       "limitAmount": 2,
       "limitNote": "单日限额 2 元",
-      "oneYearReturn": 3.28,
+      "oneYearReturn": 3.16,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.1365,
       "estimatedChange": null,
       "rate": null
@@ -274,7 +274,7 @@
       "limitNote": "单日限额 2 元",
       "oneYearReturn": 3.07,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.1263,
       "estimatedChange": null,
       "rate": null
@@ -287,7 +287,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 4.96,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.0411,
       "estimatedChange": null,
       "rate": null
@@ -300,7 +300,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 4.69,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.0163,
       "estimatedChange": null,
       "rate": null
@@ -313,7 +313,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 10.16,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.3046,
       "estimatedChange": null,
       "rate": null
@@ -326,7 +326,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 9.9,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.3009,
       "estimatedChange": null,
       "rate": null
@@ -339,7 +339,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 5.52,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.505,
       "estimatedChange": null,
       "rate": null
@@ -352,7 +352,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 10.76,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 0.3738,
       "estimatedChange": null,
       "rate": null
@@ -363,9 +363,9 @@
       "name": "景顺长城纳斯达克科技ETF联接(QDII)C人民币",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 5.7,
+      "oneYearReturn": 5.1,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.4623,
       "estimatedChange": null,
       "rate": null
@@ -379,7 +379,7 @@
       "limitNote": "单日限额 200 元",
       "oneYearReturn": -10.04,
       "fundType": "QDII-普通股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.0116,
       "estimatedChange": null,
       "rate": null
@@ -393,7 +393,7 @@
       "limitNote": "单日限额 200 元",
       "oneYearReturn": -10.4,
       "fundType": "QDII-普通股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.9827,
       "estimatedChange": null,
       "rate": null
@@ -405,9 +405,9 @@
       "limitStatus": "limited",
       "limitAmount": 10,
       "limitNote": "单日限额 10 元",
-      "oneYearReturn": 19.99,
+      "oneYearReturn": 21.01,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.68,
       "estimatedChange": null,
       "rate": null
@@ -419,9 +419,9 @@
       "limitStatus": "limited",
       "limitAmount": 10,
       "limitNote": "单日限额 10 元",
-      "oneYearReturn": 19.69,
+      "oneYearReturn": 20.71,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.6651,
       "estimatedChange": null,
       "rate": null
@@ -432,9 +432,9 @@
       "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)美元现汇",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 25.96,
+      "oneYearReturn": 27.01,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.7311,
       "estimatedChange": null,
       "rate": null
@@ -445,9 +445,9 @@
       "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)美元现钞",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 25.98,
+      "oneYearReturn": 27.02,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.7313,
       "estimatedChange": null,
       "rate": null
@@ -458,9 +458,9 @@
       "name": "天弘纳斯达克100指数发起(QDII)A",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 3.6,
+      "oneYearReturn": 3.49,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.9027,
       "estimatedChange": null,
       "rate": null
@@ -471,9 +471,9 @@
       "name": "天弘纳斯达克100指数发起(QDII)C",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 3.4,
+      "oneYearReturn": 3.28,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.8854,
       "estimatedChange": null,
       "rate": null
@@ -484,9 +484,9 @@
       "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币A",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 2.05,
+      "oneYearReturn": 1.92,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5219,
       "estimatedChange": null,
       "rate": null
@@ -497,9 +497,9 @@
       "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币C",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 1.64,
+      "oneYearReturn": 1.52,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5016,
       "estimatedChange": null,
       "rate": null
@@ -510,9 +510,9 @@
       "name": "汇添富纳斯达克100ETF发起式联接(QDII)美元现汇",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 7.13,
+      "oneYearReturn": 6.98,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.6312,
       "estimatedChange": null,
       "rate": null
@@ -523,9 +523,9 @@
       "name": "汇添富纳斯达克100ETF发起式联接(QDII)美元现钞",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 7.79,
+      "oneYearReturn": 7.65,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.6413,
       "estimatedChange": null,
       "rate": null
@@ -536,9 +536,9 @@
       "name": "景顺长城纳斯达克科技ETF联接(QDII)E人民币",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 5.91,
+      "oneYearReturn": 5.31,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.486,
       "estimatedChange": null,
       "rate": null
@@ -549,9 +549,9 @@
       "name": "摩根纳斯达克100指数(QDII)人民币A",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 3.24,
+      "oneYearReturn": 3.14,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.6365,
       "estimatedChange": null,
       "rate": null
@@ -562,9 +562,9 @@
       "name": "摩根纳斯达克100指数(QDII)人民币C",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 2.94,
+      "oneYearReturn": 2.84,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.6199,
       "estimatedChange": null,
       "rate": null
@@ -575,9 +575,9 @@
       "name": "摩根纳斯达克100指数(QDII)美元现汇A",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 8.39,
+      "oneYearReturn": 8.27,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.7455,
       "estimatedChange": null,
       "rate": null
@@ -588,9 +588,9 @@
       "name": "摩根纳斯达克100指数(QDII)美元现汇C",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 8.07,
+      "oneYearReturn": 7.95,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.7361,
       "estimatedChange": null,
       "rate": null
@@ -602,9 +602,9 @@
       "limitStatus": "limited",
       "limitAmount": 5,
       "limitNote": "单日限额 5 元",
-      "oneYearReturn": 4.13,
+      "oneYearReturn": 4.01,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5786,
       "estimatedChange": null,
       "rate": null
@@ -616,9 +616,9 @@
       "limitStatus": "limited",
       "limitAmount": 5,
       "limitNote": "单日限额 5 元",
-      "oneYearReturn": 3.93,
+      "oneYearReturn": 3.81,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5674,
       "estimatedChange": null,
       "rate": null
@@ -630,9 +630,9 @@
       "limitStatus": "limited",
       "limitAmount": 5,
       "limitNote": "单日限额 5 元",
-      "oneYearReturn": 3.62,
+      "oneYearReturn": 3.5,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5433,
       "estimatedChange": null,
       "rate": null
@@ -644,9 +644,9 @@
       "limitStatus": "limited",
       "limitAmount": 5,
       "limitNote": "单日限额 5 元",
-      "oneYearReturn": 3.37,
+      "oneYearReturn": 3.25,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5291,
       "estimatedChange": null,
       "rate": null
@@ -657,9 +657,9 @@
       "name": "招商纳斯达克100ETF发起式联接(QDII)A",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 4.32,
+      "oneYearReturn": 4.22,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.4803,
       "estimatedChange": null,
       "rate": null
@@ -670,9 +670,9 @@
       "name": "招商纳斯达克100ETF发起式联接(QDII)C",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 3.9,
+      "oneYearReturn": 3.81,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.4624,
       "estimatedChange": null,
       "rate": null
@@ -683,9 +683,9 @@
       "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 3.25,
+      "oneYearReturn": 3.13,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.3948,
       "estimatedChange": null,
       "rate": null
@@ -696,9 +696,9 @@
       "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 3,
+      "oneYearReturn": 2.88,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.384,
       "estimatedChange": null,
       "rate": null
@@ -711,7 +711,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": null,
       "estimatedChange": null,
       "rate": null
@@ -724,7 +724,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": null,
       "estimatedChange": null,
       "rate": null
@@ -737,7 +737,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 3.14,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.1364,
       "estimatedChange": null,
       "rate": null
@@ -750,7 +750,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 1.82,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5182,
       "estimatedChange": null,
       "rate": null
@@ -763,7 +763,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 1.99,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 7.5305,
       "estimatedChange": null,
       "rate": null
@@ -776,7 +776,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 4.84,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.0223,
       "estimatedChange": null,
       "rate": null
@@ -789,7 +789,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 3.28,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.8814,
       "estimatedChange": null,
       "rate": null
@@ -803,7 +803,7 @@
       "limitNote": "单日限额 5 元",
       "oneYearReturn": 3.41,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5408,
       "estimatedChange": null,
       "rate": null
@@ -817,7 +817,7 @@
       "limitNote": "单日限额 10 元",
       "oneYearReturn": 2.59,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 3.1353,
       "estimatedChange": null,
       "rate": null
@@ -830,7 +830,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 4.34,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.9798,
       "estimatedChange": null,
       "rate": null
@@ -843,7 +843,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.985,
       "estimatedChange": null,
       "rate": null
@@ -856,7 +856,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.9023,
       "estimatedChange": null,
       "rate": null
@@ -869,7 +869,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.68,
       "estimatedChange": null,
       "rate": null
@@ -882,7 +882,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5219,
       "estimatedChange": null,
       "rate": null
@@ -895,7 +895,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.505,
       "estimatedChange": null,
       "rate": null
@@ -908,7 +908,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 7.6187,
       "estimatedChange": null,
       "rate": null
@@ -921,7 +921,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 7.561,
       "estimatedChange": null,
       "rate": null
@@ -934,7 +934,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 3.2279,
       "estimatedChange": null,
       "rate": null
@@ -947,7 +947,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5786,
       "estimatedChange": null,
       "rate": null
@@ -960,7 +960,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": null,
       "estimatedChange": null,
       "rate": null
@@ -973,7 +973,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.1367,
       "estimatedChange": null,
       "rate": null
@@ -986,7 +986,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 0,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5404,
       "estimatedChange": null,
       "rate": null
@@ -999,7 +999,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 0,
       "fundType": "QDII-普通股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.0117,
       "estimatedChange": null,
       "rate": null
@@ -1011,8 +1011,8 @@
       "limitStatus": "unlimited",
       "limitNote": "无限制",
       "oneYearReturn": 0,
-      "fundType": "QDII指数型",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "fundType": "指数型-海外股票",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": null,
       "estimatedChange": null,
       "rate": null
@@ -1025,7 +1025,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 2.82,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 7.6187,
       "estimatedChange": null,
       "rate": null
@@ -1038,7 +1038,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 7.93,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.1371,
       "estimatedChange": null,
       "rate": null
@@ -1051,7 +1051,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 7.93,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.1371,
       "estimatedChange": null,
       "rate": null
@@ -1064,7 +1064,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 3.37,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.7395,
       "estimatedChange": null,
       "rate": null
@@ -1077,7 +1077,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 5.54,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.0144,
       "estimatedChange": null,
       "rate": null
@@ -1090,7 +1090,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 2.57,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.5419,
       "estimatedChange": null,
       "rate": null
@@ -1103,7 +1103,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 3.41,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.1055,
       "estimatedChange": null,
       "rate": null
@@ -1116,7 +1116,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 3.72,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.0042,
       "estimatedChange": null,
       "rate": null
@@ -1129,7 +1129,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 3.4,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.0249,
       "estimatedChange": null,
       "rate": null
@@ -1142,7 +1142,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 3.49,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.7251,
       "estimatedChange": null,
       "rate": null
@@ -1155,7 +1155,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 2.6,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.3832,
       "estimatedChange": null,
       "rate": null
@@ -1169,7 +1169,7 @@
       "limitNote": "单日限额 10 元",
       "oneYearReturn": 3.29,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 4.15,
       "estimatedChange": null,
       "rate": null
@@ -1182,7 +1182,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 4.28,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 4.1693,
       "estimatedChange": null,
       "rate": null
@@ -1196,7 +1196,7 @@
       "limitNote": "单日限额 5 元",
       "oneYearReturn": 2.17,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 7.5619,
       "estimatedChange": null,
       "rate": null
@@ -1207,9 +1207,9 @@
       "name": "纳指ETF国泰",
       "limitStatus": "suspended",
       "limitNote": "暂停申购",
-      "oneYearReturn": 3.33,
+      "oneYearReturn": 3.21,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.8514,
       "estimatedChange": null,
       "rate": null
@@ -1222,7 +1222,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 3.08,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.1279,
       "estimatedChange": null,
       "rate": null
@@ -1235,7 +1235,7 @@
       "limitNote": "无限制",
       "oneYearReturn": 3.19,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.3034,
       "estimatedChange": null,
       "rate": null
@@ -1248,7 +1248,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 3.33,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 2.0785,
       "estimatedChange": null,
       "rate": null
@@ -1261,7 +1261,7 @@
       "limitNote": "暂停申购",
       "oneYearReturn": 3.38,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 1.764,
       "estimatedChange": null,
       "rate": null
@@ -1275,13 +1275,13 @@
       "limitNote": "单日限额 10 元",
       "oneYearReturn": 2.88,
       "fundType": "指数型-海外股票",
-      "lastUpdated": "2026-12-30T13:26:55.078Z",
+      "lastUpdated": "2026-12-30T23:53:40.617Z",
       "netValue": 3.2279,
       "estimatedChange": null,
       "rate": null
     }
   ],
-  "lastUpdated": "2026-12-30T13:26:55.078Z",
+  "lastUpdated": "2026-12-30T23:53:40.617Z",
   "discoveredCount": 97,
   "source": "crawl"
 }
